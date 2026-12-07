@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **B.Tech CSE (Core)**, 1st year, Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex, Kolkata
-- 💻 Learning **C++** and **DSA in C++**: watch the lesson, then solve the problem **alone**, and only ask for hints on errors
+- 💻 **DSA Trained By WEBEL** : watch the lesson, then solve the problem **alone**, and only ask for hints on errors
 - 🎯 Goal: master **DSA**, then grow into a strong software engineer
 - 🚀 Small improvements every day
 
