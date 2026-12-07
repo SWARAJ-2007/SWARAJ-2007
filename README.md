@@ -28,9 +28,7 @@
 
 | Project | What it shows | Language |
 |---|---|---|
-| [Your-Project-1](https://github.com/YOUR-USERNAME/Your-Project-1) | Short description | C++ |
-| [Your-Project-2](https://github.com/YOUR-USERNAME/Your-Project-2) | Short description | C++ |
-
+|
 
 ---
 
