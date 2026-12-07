@@ -34,7 +34,7 @@
 
 ## 📬 Connect with Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-SWARAJ-2007-181717?style=for-the-badge&logo=github)](https://github.com/SWARAJ-2007)
+[![GitHub](https://img.shields.io/badge/GitHub-SWARAJ-2007-181717?style=for-the-badge&logo=github)](https://github.com/YOUR-GITHUB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Swaraj_Singha-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR-LINKEDIN)
 
 ---
