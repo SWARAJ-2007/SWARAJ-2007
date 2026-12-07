@@ -30,19 +30,6 @@
 | [Your-Project-1](https://github.com/YOUR-USERNAME/Your-Project-1) | Short description | C++ |
 | [Your-Project-2](https://github.com/YOUR-USERNAME/Your-Project-2) | Short description | C++ |
 
----
-
-## 📚 Learning Journey
-
-- ✅ (Jeta jeta shesh koecho tai likho)
-- 🔄 (Ja ekhon shikhcho)
-- ⏳ (Ja future-e korbe)
-
----
-
-## 🎯 Current Challenge
-
-🔄 **Now:** DSA in C++ step by step, solving the practice problems alone before moving to the next lecture.
 
 ---
 
